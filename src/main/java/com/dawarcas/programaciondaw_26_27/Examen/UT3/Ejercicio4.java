@@ -1,11 +1,25 @@
 package es.iesramonarcas.ut3.examen;
 
 /**
- * Ejercicio 4 · Asignaciones, incremento y conversiones de tipo (1,5 puntos).
+ * UT3 · Introducción a estructuras de datos (RA6) · Prueba práctica 2026-27
+ * Ejercicio 4 · Asignaciones, incremento y conversiones de tipo (1,5 puntos)
  *
- * <p>Cada apartado es independiente: todos parten de los valores iniciales
- * z = 7 y t = 8.875. Por eso cada apartado declara sus propias variables
- * dentro de un bloque { }.</p>
+ * ENUNCIADO
+ *   Cada apartado es independiente: en todos se parte de los valores iniciales
+ *   z = 7 y t = 8.875. ¿Qué valor tomarán las variables tras estas operaciones?
+ *     a) t = z;                   (0,25 puntos)
+ *     b) z++;                     (0,25 puntos)
+ *     c) z = (int) t;             (0,5 puntos)
+ *     d) byte ww = (byte) 200;    (0,5 puntos)
+ *
+ * QUÉ SE EVALÚA
+ *   Las conversiones de tipo: la implícita (de int a double), la explícita o
+ *   casting (de double a int y de int a byte) y el desbordamiento de un byte.
+ *
+ * SOLUCIÓN
+ *   Como cada apartado parte de los valores iniciales, en el código cada uno
+ *   declara sus propias variables dentro de un bloque { }. Así un apartado no
+ *   arrastra los cambios del anterior.
  *
  * @author José Manuel Martínez
  */
