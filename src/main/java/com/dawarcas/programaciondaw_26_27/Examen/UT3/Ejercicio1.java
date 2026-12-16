@@ -1,10 +1,24 @@
 package es.iesramonarcas.ut3.examen;
 
 /**
- * Ejercicio 1 · Municipios del Valle del Guadalentín (1 punto).
+ * UT3 · Introducción a estructuras de datos (RA6) · Prueba práctica 2026-27
+ * Ejercicio 1 · Municipios del Valle del Guadalentín (1 punto)
  *
- * <p>Tipo enumerado con los municipios del Valle del Guadalentín: índice de la
- * posición de Totana y recorrido con for-each del array que devuelve values().</p>
+ * ENUNCIADO
+ *   a) Defina una estructura enum con las ciudades del Valle del Guadalentín
+ *      (LORCA, TOTANA, ALHAMA DE MURCIA y PUERTO LUMBRERAS) (0,25 puntos).
+ *   b) Muestre el índice de la posición que ocupa, dentro de la estructura
+ *      definida en el apartado anterior, la ciudad de Totana (0,25 puntos).
+ *   c) Recorra, utilizando una estructura repetitiva for-each, los elementos
+ *      de un array unidimensional obtenidos a partir de la estructura definida
+ *      en el primer apartado e imprima sus elementos con el siguiente formato
+ *      (0,5 puntos):
+ *        1. Lorca
+ *        2. …
+ *
+ * QUÉ SE EVALÚA
+ *   Declarar un enum y usar sus métodos values(), ordinal() y name().
+ *   Cada apartado está señalado en el código con su puntuación.
  *
  * @author José Manuel Martínez
  */

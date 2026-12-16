@@ -4,10 +4,39 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Ejercicio 3 · Tiempos por vuelta en el circuito de Tercia (4 puntos).
+ * UT3 · Introducción a estructuras de datos (RA6) · Prueba práctica 2026-27
+ * Ejercicio 3 · Tiempos por vuelta en el circuito de Tercia (4 puntos)
  *
- * <p>Array de tiempos en segundos: recorrido invertido, media, mejor y peor
- * vuelta, paso a una lista dinámica, inserción de tiempos olvidados y consultas.</p>
+ * ENUNCIADO
+ *   El piloto de karting Ramón Arcas anota sus tiempos por vuelta en el
+ *   circuito de Tercia y quiere un programa en Java que le dé estadísticas.
+ *     Tanda 1 (30/11/26): 1 min 6 s · 1 min 3 s · 1 min 2 s
+ *     Tanda 2 (30/11/26): 1 min 5 s · 59 s · 1 min 3 s
+ *     Tanda 3 (30/11/26): 58 s · 59 s
+ *
+ *   a) Definir e inicializar un array unidimensional con todos los tiempos
+ *      expresados en segundos (1 minuto = 60 segundos). No se distinguen
+ *      tandas: todos los tiempos del día van en el mismo array (0,75 puntos).
+ *   b) Imprimir todos los tiempos con un bucle for tradicional invertido: los
+ *      primeros datos son los últimos tiempos de la tanda 3 y los últimos, los
+ *      primeros de la tanda 1 (0,5 puntos).
+ *   c) Calcular e imprimir el tiempo medio por vuelta, sin valores fijos, con
+ *      el formato «Tiempo medio por vuelta: XX,YYYY segundos» (0,5 puntos).
+ *   d) Calcular e imprimir el tiempo más rápido y el más lento, sin modificar
+ *      el orden del array, con el formato «Tiempo más rápido: XX segundos» y
+ *      «Tiempo más lento: ZZ segundos» (0,5 puntos).
+ *   e) A partir del array, definir una lista dinámica (ArrayList) y rellenarla
+ *      con sus tiempos usando un bucle for-each (0,5 puntos).
+ *   f) Faltaban dos tiempos: un cuarto tiempo en la tanda 2 de 1 min 1 s y la
+ *      primera medición de la tanda 1, de 1 min 10 s. Añadirlos en su
+ *      posición de la lista dinámica (0,75 puntos).
+ *   g) Indicar el método que dice si la lista está vacía y el que devuelve el
+ *      índice de la medición de 1 min 10 s (0,5 puntos).
+ *
+ * QUÉ SE EVALÚA
+ *   Recorridos de un array (for, for invertido y for-each), media, máximo y
+ *   mínimo, y el paso a una lista dinámica con sus métodos add, isEmpty e
+ *   indexOf. Cada apartado está señalado en el código con su puntuación.
  *
  * @author José Manuel Martínez
  */
