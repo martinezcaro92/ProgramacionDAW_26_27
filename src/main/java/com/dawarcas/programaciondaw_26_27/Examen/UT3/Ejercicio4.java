@@ -1,4 +1,4 @@
-package es.iesramonarcas.ut3.examen;
+package com.dawarcas.programaciondaw_26_27.Examen.UT3;
 
 /**
  * UT3 · Introducción a estructuras de datos (RA6) · Prueba práctica 2026-27

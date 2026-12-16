@@ -1,0 +1,8 @@
+# Ficheros generados al compilar (NetBeans/Maven): no se suben al repositorio
+target/
+*.class
+
+# Configuración local de NetBeans
+nbactions.xml
+nb-configuration.xml
+nbproject/private/
