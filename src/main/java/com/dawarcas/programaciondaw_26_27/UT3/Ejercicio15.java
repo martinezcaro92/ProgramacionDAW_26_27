@@ -20,7 +20,11 @@ package com.dawarcas.programaciondaw_26_27.UT3;
  *
  * SOLUCIÓN (apartados 1 y 2)
  *   Línea 3: system en minúscula. Java distingue mayúsculas y minúsculas.
- *            Mensaje: cannot find symbol.
+ *            Mensaje: package system does not exist (Java cree que
+ *            «system» es el nombre de un paquete).
+ *            Este error solo aparece cuando se han corregido los otros
+ *            tres: el compilador avisa primero de los errores de escritura
+ *            (sintaxis) y después de los de significado.
  *   Línea 4: falta cerrar la comilla del texto.
  *            Mensaje: unclosed string literal.
  *   Línea 5: falta el punto y coma al final de la sentencia.
