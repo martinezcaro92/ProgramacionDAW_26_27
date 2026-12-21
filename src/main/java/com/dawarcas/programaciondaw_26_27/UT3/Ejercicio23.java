@@ -1,10 +1,27 @@
-package es.iesramonarcas.ut3;
+package com.dawarcas.programaciondaw_26_27.UT3;
 
 /**
- * Ejercicio 2.3 · Traza de conversiones
- * UT3 · Bloque 2. Tipos de datos primitivos
+ * UT3 · Introducción a estructuras de datos (RA6)
+ * Bloque 2 · Tipos de datos primitivos
+ * Ejercicio 2.3 · Traza de conversiones (Medio · Papel · Visto en clase)
  *
- * Salida: 3, 1, 3.5, 9, 66, B y -128.
+ * ENUNCIADO
+ *   1. Escribe el valor que muestra cada println del código.
+ *   2. Explica en una frase por qué.
+ *   3. Comprueba en NetBeans.
+ *
+ * SOLUCIÓN
+ *   El apartado 1 es el número que aparece al principio del comentario de
+ *   cada línea, y el apartado 2 es la explicación que lo sigue.
+ *
+ * SALIDA ESPERADA
+ *   3
+ *   1
+ *   3.5
+ *   9
+ *   66
+ *   B
+ *   -128
  *
  * @author José Manuel Martínez
  */
